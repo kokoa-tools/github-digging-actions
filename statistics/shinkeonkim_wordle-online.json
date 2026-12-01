@@ -1,0 +1,91 @@
+{
+  "repository": "shinkeonkim/wordle-online",
+  "owner": "shinkeonkim",
+  "name": "wordle-online",
+  "description": null,
+  "language": "Python",
+  "created_at": "2024-08-16 13:28:49 UTC",
+  "updated_at": "2025-03-18 15:33:57 UTC",
+  "size": 6,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 1,
+  "analyzed_at": "2026-12-01T12:51:10+0000",
+  "commit_statistics": {
+    "shinkeonkim": {
+      "commits": 2,
+      "additions": 419,
+      "deletions": 0,
+      "email": "singun11@kookmin.ac.kr",
+      "languages": {
+        "YAML": {
+          "additions": 38,
+          "deletions": 0,
+          "commits": 1
+        },
+        "Dockerfile": {
+          "additions": 59,
+          "deletions": 0,
+          "commits": 2
+        },
+        "Python": {
+          "additions": 136,
+          "deletions": 0,
+          "commits": 2
+        },
+        "Text": {
+          "additions": 5,
+          "deletions": 0,
+          "commits": 1
+        },
+        "JSON": {
+          "additions": 30,
+          "deletions": 0,
+          "commits": 1
+        },
+        "HTML": {
+          "additions": 11,
+          "deletions": 0,
+          "commits": 1
+        },
+        "JavaScript": {
+          "additions": 107,
+          "deletions": 0,
+          "commits": 3
+        }
+      }
+    },
+    "kokoa": {
+      "commits": 1,
+      "additions": 1,
+      "deletions": 0,
+      "email": "singun11@kookmin.ac.kr",
+      "languages": {
+        "Markdown": {
+          "additions": 1,
+          "deletions": 0,
+          "commits": 1
+        }
+      }
+    }
+  },
+  "language_statistics": {
+    "Python": {
+      "bytes": 4496,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 2671,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 1363,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 222,
+      "percentage": 0
+    }
+  }
+}

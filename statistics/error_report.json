@@ -1,0 +1,678 @@
+{
+  "timestamp": "2026-12-01T12:56:53+0000",
+  "total_errors": 96,
+  "errors": [
+    {
+      "repository": "shinkeonkim/AD_project_athena",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/AD_project_athena: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C4C:12C888:1AD4BD5:539B248:6B0EC411 and timestamp 2026-12-01 12:56:49 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:49+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/alcolpedia-1",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/alcolpedia-1: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C69:2A35EC:1BE6005:5728C92:6B0EC411 and timestamp 2026-12-01 12:56:49 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:49+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/my-lost-city",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/my-lost-city: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C51:199327:1D9BB05:5C24268:6B0EC411 and timestamp 2026-12-01 12:56:49 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:49+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/alcolpedia-app",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/alcolpedia-app: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C6A:33B933:1E45938:5F80CFA:6B0EC411 and timestamp 2026-12-01 12:56:49 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:49+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/my-portfolio",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/my-portfolio: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C6B:F4B5:1D16232:5A91D8A:6B0EC411 and timestamp 2026-12-01 12:56:49 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:49+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "Algo-Sports/algo-sports-front",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/Algo-Sports/algo-sports-front: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C6C:15FB5F:1ACA7D5:53B2806:6B0EC411 and timestamp 2026-12-01 12:56:49 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1560
+    },
+    {
+      "repository": "shinkeonkim/alggago",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/alggago: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C50:3E0280:1CCA11A:59AE6D6:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/my-projects",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/my-projects: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C52:3C4083:1C49CED:582CEA5:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "Algo-Sports/Algo-sports-logic",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/Algo-Sports/Algo-sports-logic: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C6D:2A35EC:1BE611A:5728FE3:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1560
+    },
+    {
+      "repository": "shinkeonkim/algorithm-note",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/algorithm-note: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C6E:15FB5F:1ACA8DE:53B2AF4:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/my-resume",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/my-resume: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C6F:318309:1E00481:5D32F97:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "Algo-Sports/judge-server",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/Algo-Sports/judge-server: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C70:3A8C82:1B11BAF:5458027:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1560
+    },
+    {
+      "repository": "shinkeonkim/algorithms",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/algorithms: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C53:199327:1D9BD4A:5C248FF:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "Algo-Sports/next-canvas-example",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/Algo-Sports/next-canvas-example: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C72:318309:1E00514:5D33146:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1560
+    },
+    {
+      "repository": "shinkeonkim/my-rose-war",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/my-rose-war: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C71:E6139:1C443A3:57ED077:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/android-hanalum",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/android-hanalum: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C74:3F88F8:1BE573D:5731416:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "Algo-Sports/Online-Judge",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/Algo-Sports/Online-Judge: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C75:12C888:1AD4EF3:539BC29:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1560
+    },
+    {
+      "repository": "shinkeonkim/nextjs-blog-example",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/nextjs-blog-example: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C76:3B8A20:1C83FF4:58F1244:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/anime-ontology",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/anime-ontology: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C54:13B25:1B90627:55F1643:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/BOJ",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/BOJ: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C55:10D09E:1C6D51B:5893199:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/notion-blog",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/notion-blog: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C78:148A9A:1D12733:5A9F902:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/archify",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/archify: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C79:182668:1D1F5DB:5A8AF73:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/boj-jandi-site",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/boj-jandi-site: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C7A:3DC569:1F202BE:611C77A:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/notion-bs-badge",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/notion-bs-badge: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C7B:3A8C82:1B11DC1:5458708:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/army-tiger",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/army-tiger: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C57:29C804:1C866BC:59CD977:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/boj-solution-archiving-site",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/boj-solution-archiving-site: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C7C:206814:1CB1208:59756B7:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/oh-my-interview-helper",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/oh-my-interview-helper: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C7D:1DA869:1C118B0:5773258:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/awesome",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/awesome: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C7E:206814:1CB1241:597579A:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/books",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/books: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C56:2A35EC:1BE64D7:5729BCD:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/oh-my-persona",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/oh-my-persona: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C80:12C888:1AD5165:539C388:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/Basic-Shopping-Basket",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/Basic-Shopping-Basket: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C7F:1277B1:1BC3C2E:568A542:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/can-you-catch-circle",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/can-you-catch-circle: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C81:3DAF3F:1C26270:57CBCC5:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/basic_django_template",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/basic_django_template: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C83:143B89:1C7B316:5A10DB7:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/oh-my-webtoon",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/oh-my-webtoon: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C82:2BA78C:19E3641:5102F7C:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/blog-comments",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/blog-comments: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C59:50E8A:1BD836C:56C7EE1:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/claw-code",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/claw-code: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C58:541B4:1AE85BE:5403B23:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/OnlineJudge",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/OnlineJudge: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C5A:541B4:1AE85C1:5403B27:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/boardai",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/boardai: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C84:21954:1D65204:5B5F409:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1520
+    },
+    {
+      "repository": "shinkeonkim/paeon",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/paeon: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C86:AC20:1B71673:558B19D:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/clone-bs-youtube",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/clone-bs-youtube: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C85:AC20:1B7166E:558B179:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/clotho",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/clotho: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C88:2ECF7:1C5DB39:58751BC:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/personal-awesome",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/personal-awesome: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C87:14677D:1B71D11:55991C9:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/clotho-docs",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/clotho-docs: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C5B:143B89:1C7B55C:5A114AA:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/prevent-factory-video-deletion",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/prevent-factory-video-deletion: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C5E:2ECF7:1C5DBF4:5875421:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/clotho-editor",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/clotho-editor: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C89:3DAF3F:1C2653C:57CC617:6B0EC412 and timestamp 2026-12-01 12:56:50 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:50+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/productive-box",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/productive-box: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C8A:21954:1D65406:5B5FA82:6B0EC412 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/code-executor",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/code-executor: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C8B:3DC569:1F20864:611D8F8:6B0EC412 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/project-lens",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/project-lens: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C5C:14D6E6:1D1962D:5ABA18A:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/code-judger",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/code-judger: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C5D:1ABDC6:1B2F3EE:54DEC34:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/project_a",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/project_a: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C8C:2B5D32:1C73510:589B4BD:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/code-testcase-generator",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/code-testcase-generator: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C8D:20F93E:1CBFD11:59EA74F:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/random_word_website",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/random_word_website: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C64:1AEA0F:1A02499:512149F:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/codekr",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/codekr: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C8E:2EC52A:1B7CC13:55A6236:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/react-native-blog-example",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/react-native-blog-example: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C8F:2FF91C:1BBEF17:56785CD:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/Coding_Camp",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/Coding_Camp: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C90:15FB5F:1ACB158:53B458B:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/re_hanalum",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/re_hanalum: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C91:29C804:1C86DEE:59CEFFF:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/Course-Registeration-System",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/Course-Registeration-System: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C92:31CFFC:1CFD867:5A36B4C:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/safe-cover-letter",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/safe-cover-letter: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C93:2A35EC:1BE6B93:572B135:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/css-animation-study",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/css-animation-study: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C63:31EEB4:1B09CC2:5465074:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/django-blog",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/django-blog: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C66:1DA869:1C120F2:5774CB4:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/saveMsgDiscordBot",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/saveMsgDiscordBot: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C65:3A8C82:1B125A0:5459FEF:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/django-coffee-model",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/django-coffee-model: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C18:14677D:1B72288:559A23D:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/shinkeonkim",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/shinkeonkim: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C17:31EEB4:1B09DB2:5465368:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/django_o_template",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/django_o_template: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C94:3A982C:1B3227A:54B932E:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/shinkeonkim.github.io",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/shinkeonkim.github.io: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C95:1DA869:1C121FC:5774FDB:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/slidev-md-boilterplate",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/slidev-md-boilterplate: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C96:2EC52A:1B7CF8B:55A6CD7:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/dpd_template",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/dpd_template: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C19:243348:1B5CE3E:554976F:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/drawing",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/drawing: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C98:364DF5:1CF229D:5A3D014:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/snippets",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/snippets: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C97:C107:1CF2021:5A3701A:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/drf-discord-handler",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/drf-discord-handler: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C1D:3375E6:1B79066:55BA7B7:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/study-aif-site",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/study-aif-site: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C28:83469:208529E:67B8FEB:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/teamnotes",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/teamnotes: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C9A:37B7B:1DDE3D1:5D1984F:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/empty_django_project",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/empty_django_project: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C99:3E0280:1CCAFC2:59B14AA:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/factorio-ai-resources",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/factorio-ai-resources: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C9B:3B8A20:1C84DBA:58F3D2D:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/today-ps",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/today-ps: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C1C:F4B5:1D1738A:5A95343:6B0EC413 and timestamp 2026-12-01 12:56:51 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:51+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/flutter_slidable_example",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/flutter_slidable_example: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C9C:243348:1B5D0B8:5549F2C:6B0EC413 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/twin-ai",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/twin-ai: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C9D:3A982C:1B32591:54B9CD9:6B0EC413 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/umjunsik-lang-server",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/umjunsik-lang-server: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C2C:C4198:1D2E477:5B371EA:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/github-stats-box",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/github-stats-box: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C1A:2EC52A:1B7D291:55A7676:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/url-shortener",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/url-shortener: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C9E:3E0280:1CCB1E6:59B1BFA:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/good-bye-boj",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/good-bye-boj: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C9F:1BEB1D:1D43E6F:5B3A77D:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/hackathon-dj-template",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/hackathon-dj-template: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C2A:F4B5:1D175D7:5A95AD3:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/vue-blog",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/vue-blog: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C68:14677D:1B72784:559B210:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/what-did-you-do-today",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/what-did-you-do-today: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C31:2A35EC:1BE7281:572C6B0:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1540
+    },
+    {
+      "repository": "shinkeonkim/hangul",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/hangul: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C2E:2EC52A:1B7D3F4:55A7ABF:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/HelloAlgo",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/HelloAlgo: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1CA0:37B7B:1DDE7AF:5D1A483:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/hexagonal-grid-illumination-visualizer",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/hexagonal-grid-illumination-visualizer: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C32:50E8A:1BD9093:56CA82C:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/In-Kookmin-Extension",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/In-Kookmin-Extension: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1CA1:3A982C:1B328FF:54BA809:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/is_likelion",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/is_likelion: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C33:28560F:1DC9705:5CA5127:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/janggi-go-game-server",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/janggi-go-game-server: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1CA2:243348:1B5D555:554AD43:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/khonshu",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/khonshu: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C30:C4198:1D2E8C2:5B37F65:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/kmu-ecampus-darkmode-extension",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/kmu-ecampus-darkmode-extension: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C34:1296BB:1BFA979:5736AAF:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/kmu-likelion-slack-noti-action",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/kmu-likelion-slack-noti-action: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C38:F1B09:1B36960:54DBF16:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/know_yeah_bot",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/know_yeah_bot: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1CA3:3B8A20:1C854FE:58F5409:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/likelion-git-practice",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/likelion-git-practice: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C36:182668:1D20AFD:5A8F0C9:6B0EC414 and timestamp 2026-12-01 12:56:52 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:52+0000",
+      "thread_id": 1580
+    },
+    {
+      "repository": "shinkeonkim/llm-wiki",
+      "error_type": "Rate Limited (403)",
+      "error_message": "GET https://api.github.com/repos/shinkeonkim/llm-wiki: 403 - API rate limit exceeded for user ID 47373998. If you reach out to GitHub Support for help, please include the request ID 1C3A:BA8AC:1CFFB8A:5A53A42:6B0EC414 and timestamp 2026-12-01 12:56:53 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) // See: https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",
+      "timestamp": "2026-12-01T12:56:53+0000",
+      "thread_id": 1580
+    }
+  ]
+}

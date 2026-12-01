@@ -1,0 +1,57 @@
+{
+  "repository": "shinkeonkim/10th-oop-facts-misconceptions",
+  "owner": "shinkeonkim",
+  "name": "10th-oop-facts-misconceptions",
+  "description": null,
+  "language": null,
+  "created_at": "2026-11-01 05:53:49 UTC",
+  "updated_at": "2026-11-02 13:16:55 UTC",
+  "size": 12,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2026-12-01T12:52:28+0000",
+  "commit_statistics": {
+    "kokoa": {
+      "commits": 1,
+      "additions": 1,
+      "deletions": 5,
+      "email": "dev.shinkeonkim@gmail.com",
+      "languages": {
+        "Markdown": {
+          "additions": 1,
+          "deletions": 5,
+          "commits": 1
+        }
+      }
+    },
+    "shinkeonkim": {
+      "commits": 1,
+      "additions": 99,
+      "deletions": 0,
+      "email": "dev.shinkeonkim@gmail.com",
+      "languages": {
+        "Markdown": {
+          "additions": 99,
+          "deletions": 0,
+          "commits": 3
+        }
+      }
+    },
+    "cloudclub-kr": {
+      "commits": 1,
+      "additions": 1,
+      "deletions": 0,
+      "email": "cloudclub2022@gmail.com",
+      "languages": {
+        "Markdown": {
+          "additions": 1,
+          "deletions": 0,
+          "commits": 1
+        }
+      }
+    }
+  },
+  "language_statistics": {}
+}

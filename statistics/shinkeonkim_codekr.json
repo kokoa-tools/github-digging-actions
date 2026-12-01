@@ -1,0 +1,187 @@
+{
+  "repository": "shinkeonkim/codekr",
+  "owner": "shinkeonkim",
+  "name": "codekr",
+  "description": "오픈소스 온라인 저지 시스템",
+  "language": "Kotlin",
+  "created_at": "2026-08-09 16:50:30 UTC",
+  "updated_at": "2026-09-01 02:53:14 UTC",
+  "size": 53745,
+  "stargazers_count": 1,
+  "watchers_count": 1,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2026-11-01T03:04:13+0000",
+  "commit_statistics": {
+    "github-actions[bot]": {
+      "commits": 39,
+      "additions": 39,
+      "deletions": 39,
+      "email": "41898282+github-actions[bot]@users.noreply.github.com",
+      "languages": {
+        "YAML": {
+          "additions": 39,
+          "deletions": 39,
+          "commits": 39
+        }
+      }
+    },
+    "kokoa": {
+      "commits": 209,
+      "additions": 66176,
+      "deletions": 4074,
+      "email": "dev.shinkeonkim@gmail.com",
+      "languages": {
+        "Go": {
+          "additions": 7631,
+          "deletions": 226,
+          "commits": 168
+        },
+        "YAML": {
+          "additions": 2021,
+          "deletions": 138,
+          "commits": 90
+        },
+        "Dockerfile": {
+          "additions": 73,
+          "deletions": 0,
+          "commits": 4
+        },
+        "Kotlin": {
+          "additions": 24963,
+          "deletions": 773,
+          "commits": 591
+        },
+        "Markdown": {
+          "additions": 5933,
+          "deletions": 120,
+          "commits": 186
+        },
+        "JSON": {
+          "additions": 1414,
+          "deletions": 19,
+          "commits": 63
+        },
+        "Python": {
+          "additions": 912,
+          "deletions": 9,
+          "commits": 13
+        },
+        "TypeScript": {
+          "additions": 20177,
+          "deletions": 2578,
+          "commits": 648
+        },
+        "SQL": {
+          "additions": 1101,
+          "deletions": 0,
+          "commits": 38
+        },
+        "Shell": {
+          "additions": 1623,
+          "deletions": 191,
+          "commits": 26
+        },
+        "Text": {
+          "additions": 1,
+          "deletions": 0,
+          "commits": 1
+        },
+        "Makefile": {
+          "additions": 28,
+          "deletions": 5,
+          "commits": 5
+        },
+        "TOML": {
+          "additions": 11,
+          "deletions": 0,
+          "commits": 1
+        },
+        "CSS": {
+          "additions": 38,
+          "deletions": 6,
+          "commits": 2
+        }
+      }
+    },
+    "shinkeonkim": {
+      "commits": 243,
+      "additions": 53860,
+      "deletions": 3259,
+      "email": "dev.shinkeonkim@gmail.com",
+      "languages": {
+        "Go": {
+          "additions": 7528,
+          "deletions": 301,
+          "commits": 180
+        },
+        "YAML": {
+          "additions": 1567,
+          "deletions": 101,
+          "commits": 81
+        },
+        "Dockerfile": {
+          "additions": 73,
+          "deletions": 0,
+          "commits": 4
+        },
+        "Kotlin": {
+          "additions": 20080,
+          "deletions": 764,
+          "commits": 515
+        },
+        "Markdown": {
+          "additions": 4992,
+          "deletions": 132,
+          "commits": 161
+        },
+        "JSON": {
+          "additions": 1399,
+          "deletions": 30,
+          "commits": 61
+        },
+        "Python": {
+          "additions": 902,
+          "deletions": 7,
+          "commits": 12
+        },
+        "TypeScript": {
+          "additions": 14599,
+          "deletions": 1695,
+          "commits": 463
+        },
+        "SQL": {
+          "additions": 991,
+          "deletions": 9,
+          "commits": 38
+        },
+        "Shell": {
+          "additions": 1380,
+          "deletions": 168,
+          "commits": 31
+        },
+        "Text": {
+          "additions": 1,
+          "deletions": 0,
+          "commits": 1
+        },
+        "Makefile": {
+          "additions": 28,
+          "deletions": 5,
+          "commits": 5
+        },
+        "TOML": {
+          "additions": 11,
+          "deletions": 0,
+          "commits": 1
+        },
+        "CSS": {
+          "additions": 36,
+          "deletions": 6,
+          "commits": 1
+        }
+      }
+    }
+  },
+  "language_statistics": {}
+}
