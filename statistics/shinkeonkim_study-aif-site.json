@@ -1,0 +1,30 @@
+{
+  "repository": "shinkeonkim/study-aif-site",
+  "owner": "shinkeonkim",
+  "name": "study-aif-site",
+  "description": null,
+  "language": "TypeScript",
+  "created_at": "2026-07-22 15:16:11 UTC",
+  "updated_at": "2026-07-23 14:56:54 UTC",
+  "size": 305,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:26+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "TypeScript": {
+      "bytes": 74645,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 8197,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 2992,
+      "percentage": 0
+    }
+  }
+}

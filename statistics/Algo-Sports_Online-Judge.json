@@ -1,0 +1,42 @@
+{
+  "repository": "Algo-Sports/Online-Judge",
+  "owner": "Algo-Sports",
+  "name": "Online-Judge",
+  "description": "Online Judge for Coding Competitions ",
+  "language": null,
+  "created_at": "2020-12-01 16:14:37 UTC",
+  "updated_at": "2020-12-01 16:14:38 UTC",
+  "size": 1617,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:06+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "TypeScript": {
+      "bytes": 143407,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 46387,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 9926,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 5839,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 504,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 286,
+      "percentage": 0
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "repository": "Algo-Sports/judge-server",
+  "owner": "Algo-Sports",
+  "name": "judge-server",
+  "description": "Judging backend server for the DMOJ online judge.",
+  "language": null,
+  "created_at": "2020-12-01 15:30:57 UTC",
+  "updated_at": "2020-12-01 15:30:59 UTC",
+  "size": 6346,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:04+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 341782,
+      "percentage": 0
+    },
+    "C++": {
+      "bytes": 50973,
+      "percentage": 0
+    },
+    "C": {
+      "bytes": 7303,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 1218,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 968,
+      "percentage": 0
+    },
+    "Makefile": {
+      "bytes": 477,
+      "percentage": 0
+    }
+  }
+}

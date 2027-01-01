@@ -1,0 +1,22 @@
+{
+  "repository": "shinkeonkim/django-coffee-model",
+  "owner": "shinkeonkim",
+  "name": "django-coffee-model",
+  "description": " Base Models of Django such as Coffee of Developers",
+  "language": "Python",
+  "created_at": "2021-11-14 05:26:54 UTC",
+  "updated_at": "2021-11-28 07:17:41 UTC",
+  "size": 13,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:19+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 3949,
+      "percentage": 0
+    }
+  }
+}

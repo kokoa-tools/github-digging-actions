@@ -1,0 +1,30 @@
+{
+  "repository": "shinkeonkim/css-animation-study",
+  "owner": "shinkeonkim",
+  "name": "css-animation-study",
+  "description": null,
+  "language": "CSS",
+  "created_at": "2020-11-07 17:04:26 UTC",
+  "updated_at": "2020-11-12 14:28:23 UTC",
+  "size": 1267,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:17+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "CSS": {
+      "bytes": 7449,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 6581,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 4517,
+      "percentage": 0
+    }
+  }
+}

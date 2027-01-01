@@ -1,0 +1,22 @@
+{
+  "repository": "shinkeonkim/notion-bs-badge",
+  "owner": "shinkeonkim",
+  "name": "notion-bs-badge",
+  "description": null,
+  "language": "HTML",
+  "created_at": "2021-04-24 18:12:55 UTC",
+  "updated_at": "2021-04-24 18:53:52 UTC",
+  "size": 1,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:08+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "HTML": {
+      "bytes": 3161,
+      "percentage": 0
+    }
+  }
+}

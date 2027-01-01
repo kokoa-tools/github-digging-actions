@@ -1,0 +1,30 @@
+{
+  "repository": "shinkeonkim/hangul",
+  "owner": "shinkeonkim",
+  "name": "hangul",
+  "description": "visualize hangul",
+  "language": "JavaScript",
+  "created_at": "2022-05-22 15:33:33 UTC",
+  "updated_at": "2022-05-23 14:07:38 UTC",
+  "size": 2,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:28+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "JavaScript": {
+      "bytes": 1071,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 1043,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 438,
+      "percentage": 0
+    }
+  }
+}

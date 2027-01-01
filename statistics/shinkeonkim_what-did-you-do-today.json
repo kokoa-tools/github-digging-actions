@@ -1,0 +1,96 @@
+{
+  "repository": "shinkeonkim/what-did-you-do-today",
+  "owner": "shinkeonkim",
+  "name": "what-did-you-do-today",
+  "description": "https://algorithm.sellon.link/",
+  "language": "Python",
+  "created_at": "2022-09-05 10:16:33 UTC",
+  "updated_at": "2022-11-27 17:17:35 UTC",
+  "size": 73,
+  "stargazers_count": 2,
+  "watchers_count": 2,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:30:28+0000",
+  "commit_statistics": {
+    "shinkeonkim": {
+      "commits": 22,
+      "additions": 2691,
+      "deletions": 136,
+      "email": "singun11@kookmin.ac.kr",
+      "languages": {
+        "Python": {
+          "additions": 1180,
+          "deletions": 72,
+          "commits": 69
+        },
+        "HTML": {
+          "additions": 196,
+          "deletions": 29,
+          "commits": 6
+        },
+        "YAML": {
+          "additions": 189,
+          "deletions": 7,
+          "commits": 13
+        },
+        "Dockerfile": {
+          "additions": 47,
+          "deletions": 4,
+          "commits": 5
+        },
+        "Shell": {
+          "additions": 198,
+          "deletions": 4,
+          "commits": 5
+        },
+        "Markdown": {
+          "additions": 16,
+          "deletions": 13,
+          "commits": 2
+        },
+        "SQL": {
+          "additions": 1,
+          "deletions": 0,
+          "commits": 1
+        },
+        "Config": {
+          "additions": 135,
+          "deletions": 0,
+          "commits": 3
+        }
+      }
+    },
+    "kokoa": {
+      "commits": 3,
+      "additions": 3,
+      "deletions": 3,
+      "email": "singun11@kookmin.ac.kr",
+      "languages": {
+        "YAML": {
+          "additions": 3,
+          "deletions": 3,
+          "commits": 3
+        }
+      }
+    }
+  },
+  "language_statistics": {
+    "Python": {
+      "bytes": 34335,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 5495,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 4520,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 811,
+      "percentage": 0
+    }
+  }
+}

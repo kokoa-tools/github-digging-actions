@@ -1,0 +1,78 @@
+{
+  "repository": "shinkeonkim/my-leetcode",
+  "owner": "shinkeonkim",
+  "name": "my-leetcode",
+  "description": null,
+  "language": "Python",
+  "created_at": "2026-06-19 05:23:01 UTC",
+  "updated_at": "2026-10-09 14:10:07 UTC",
+  "size": 1230,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:32:15+0000",
+  "commit_statistics": {
+    "kokoa": {
+      "commits": 945,
+      "additions": 15654,
+      "deletions": 276,
+      "email": "dev.shinkeonkim@gmail.com",
+      "languages": {
+        "JSON": {
+          "additions": 136,
+          "deletions": 136,
+          "commits": 136
+        },
+        "Markdown": {
+          "additions": 11786,
+          "deletions": 0,
+          "commits": 472
+        },
+        "TypeScript": {
+          "additions": 155,
+          "deletions": 26,
+          "commits": 9
+        },
+        "Python": {
+          "additions": 3230,
+          "deletions": 113,
+          "commits": 240
+        },
+        "C++": {
+          "additions": 174,
+          "deletions": 0,
+          "commits": 7
+        },
+        "SQL": {
+          "additions": 102,
+          "deletions": 0,
+          "commits": 10
+        },
+        "JavaScript": {
+          "additions": 71,
+          "deletions": 1,
+          "commits": 4
+        }
+      }
+    }
+  },
+  "language_statistics": {
+    "Python": {
+      "bytes": 93982,
+      "percentage": 0
+    },
+    "C++": {
+      "bytes": 3600,
+      "percentage": 0
+    },
+    "TypeScript": {
+      "bytes": 3364,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 3025,
+      "percentage": 0
+    }
+  }
+}

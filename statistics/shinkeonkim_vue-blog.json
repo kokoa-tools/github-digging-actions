@@ -1,0 +1,64 @@
+{
+  "repository": "shinkeonkim/vue-blog",
+  "owner": "shinkeonkim",
+  "name": "vue-blog",
+  "description": null,
+  "language": "Vue",
+  "created_at": "2021-03-20 13:33:17 UTC",
+  "updated_at": "2021-03-20 13:49:11 UTC",
+  "size": 91,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:30:27+0000",
+  "commit_statistics": {
+    "shinkeonkim": {
+      "commits": 1,
+      "additions": 12492,
+      "deletions": 0,
+      "email": "singun11@kookmin.ac.kr",
+      "languages": {
+        "Markdown": {
+          "additions": 24,
+          "deletions": 0,
+          "commits": 1
+        },
+        "JavaScript": {
+          "additions": 9,
+          "deletions": 0,
+          "commits": 2
+        },
+        "JSON": {
+          "additions": 12335,
+          "deletions": 0,
+          "commits": 2
+        },
+        "HTML": {
+          "additions": 17,
+          "deletions": 0,
+          "commits": 1
+        },
+        "Vue": {
+          "additions": 84,
+          "deletions": 0,
+          "commits": 2
+        }
+      }
+    }
+  },
+  "language_statistics": {
+    "Vue": {
+      "bytes": 2504,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 611,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 163,
+      "percentage": 0
+    }
+  }
+}

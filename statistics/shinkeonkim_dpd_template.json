@@ -1,0 +1,30 @@
+{
+  "repository": "shinkeonkim/dpd_template",
+  "owner": "shinkeonkim",
+  "name": "dpd_template",
+  "description": "Django, PostgreSQL, Docker Template",
+  "language": "Python",
+  "created_at": "2022-05-08 11:36:17 UTC",
+  "updated_at": "2022-07-10 03:29:15 UTC",
+  "size": 29,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:20+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 6203,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 5629,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 638,
+      "percentage": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "repository": "shinkeonkim/empty_django_project",
+  "owner": "shinkeonkim",
+  "name": "empty_django_project",
+  "description": "This Project is \"Empty\" Django Project using just test runserver",
+  "language": "Python",
+  "created_at": "2021-09-25 00:39:25 UTC",
+  "updated_at": "2021-10-12 22:00:52 UTC",
+  "size": 4,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:23+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 5376,
+      "percentage": 0
+    }
+  }
+}

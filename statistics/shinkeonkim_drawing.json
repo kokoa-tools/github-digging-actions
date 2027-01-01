@@ -1,0 +1,30 @@
+{
+  "repository": "shinkeonkim/drawing",
+  "owner": "shinkeonkim",
+  "name": "drawing",
+  "description": "심플 그림판 프로젝트",
+  "language": "JavaScript",
+  "created_at": "2022-04-23 07:28:40 UTC",
+  "updated_at": "2025-03-18 23:55:04 UTC",
+  "size": 22,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:21+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "JavaScript": {
+      "bytes": 4506,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 707,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 104,
+      "percentage": 0
+    }
+  }
+}

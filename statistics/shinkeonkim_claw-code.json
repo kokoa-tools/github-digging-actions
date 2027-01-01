@@ -1,0 +1,30 @@
+{
+  "repository": "shinkeonkim/claw-code",
+  "owner": "shinkeonkim",
+  "name": "claw-code",
+  "description": "The fastest repo in history to surpass 50K stars ⭐, reaching the milestone in just 2 hours after publication. Better Harness Tools that make real things done. Now writing in Rust using oh-my-codex.",
+  "language": null,
+  "created_at": "2026-04-01 10:44:02 UTC",
+  "updated_at": "2026-04-02 01:01:06 UTC",
+  "size": 5860,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:07+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Rust": {
+      "bytes": 1028885,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 88705,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 190,
+      "percentage": 0
+    }
+  }
+}

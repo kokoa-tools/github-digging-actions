@@ -1,0 +1,22 @@
+{
+  "repository": "shinkeonkim/know_yeah_bot",
+  "owner": "shinkeonkim",
+  "name": "know_yeah_bot",
+  "description": "Discord Bot",
+  "language": null,
+  "created_at": "2020-11-24 03:57:43 UTC",
+  "updated_at": "2020-11-24 03:57:44 UTC",
+  "size": 11,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:36+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 5834,
+      "percentage": 0
+    }
+  }
+}

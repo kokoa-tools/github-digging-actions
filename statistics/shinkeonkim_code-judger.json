@@ -1,0 +1,26 @@
+{
+  "repository": "shinkeonkim/code-judger",
+  "owner": "shinkeonkim",
+  "name": "code-judger",
+  "description": "Rust/Docker 기반 code-executor를 활용하는 코드 채점기",
+  "language": "Rust",
+  "created_at": "2025-06-03 03:11:39 UTC",
+  "updated_at": "2025-06-11 02:40:37 UTC",
+  "size": 15,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:12+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Rust": {
+      "bytes": 9231,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 888,
+      "percentage": 0
+    }
+  }
+}

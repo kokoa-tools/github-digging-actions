@@ -1,0 +1,38 @@
+{
+  "repository": "shinkeonkim/my-lost-city",
+  "owner": "shinkeonkim",
+  "name": "my-lost-city",
+  "description": null,
+  "language": "TypeScript",
+  "created_at": "2026-11-21 05:10:53 UTC",
+  "updated_at": "2026-11-22 02:28:28 UTC",
+  "size": 45709,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:02+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "TypeScript": {
+      "bytes": 185955,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 47140,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 28914,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 635,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 413,
+      "percentage": 0
+    }
+  }
+}

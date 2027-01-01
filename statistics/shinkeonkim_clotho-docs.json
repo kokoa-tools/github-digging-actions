@@ -1,0 +1,34 @@
+{
+  "repository": "shinkeonkim/clotho-docs",
+  "owner": "shinkeonkim",
+  "name": "clotho-docs",
+  "description": null,
+  "language": "TypeScript",
+  "created_at": "2026-09-01 10:00:32 UTC",
+  "updated_at": "2026-09-16 06:23:46 UTC",
+  "size": 4192,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:10+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "TypeScript": {
+      "bytes": 100959,
+      "percentage": 0
+    },
+    "MDX": {
+      "bytes": 88493,
+      "percentage": 0
+    },
+    "Astro": {
+      "bytes": 39034,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 11951,
+      "percentage": 0
+    }
+  }
+}

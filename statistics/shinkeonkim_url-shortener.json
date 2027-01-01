@@ -1,0 +1,38 @@
+{
+  "repository": "shinkeonkim/url-shortener",
+  "owner": "shinkeonkim",
+  "name": "url-shortener",
+  "description": null,
+  "language": "Go",
+  "created_at": "2026-05-21 16:08:49 UTC",
+  "updated_at": "2026-08-28 06:56:36 UTC",
+  "size": 55,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 4,
+  "analyzed_at": "2027-01-01T04:38:31+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Go": {
+      "bytes": 35126,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 1224,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 1178,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 644,
+      "percentage": 0
+    },
+    "Makefile": {
+      "bytes": 314,
+      "percentage": 0
+    }
+  }
+}

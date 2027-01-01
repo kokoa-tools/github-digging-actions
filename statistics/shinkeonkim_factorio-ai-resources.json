@@ -1,0 +1,26 @@
+{
+  "repository": "shinkeonkim/factorio-ai-resources",
+  "owner": "shinkeonkim",
+  "name": "factorio-ai-resources",
+  "description": null,
+  "language": "Python",
+  "created_at": "2026-10-04 10:55:58 UTC",
+  "updated_at": "2026-10-17 14:50:45 UTC",
+  "size": 29932,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:24+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 392921,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 1470,
+      "percentage": 0
+    }
+  }
+}

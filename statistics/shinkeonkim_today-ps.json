@@ -1,0 +1,58 @@
+{
+  "repository": "shinkeonkim/today-ps",
+  "owner": "shinkeonkim",
+  "name": "today-ps",
+  "description": "Online Judge Site Solution",
+  "language": "C++",
+  "created_at": "2019-03-13 01:25:03 UTC",
+  "updated_at": "2026-04-23 11:52:17 UTC",
+  "size": 955,
+  "stargazers_count": 1,
+  "watchers_count": 1,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:28+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "C++": {
+      "bytes": 778683,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 279831,
+      "percentage": 0
+    },
+    "Java": {
+      "bytes": 25494,
+      "percentage": 0
+    },
+    "C": {
+      "bytes": 407,
+      "percentage": 0
+    },
+    "Ruby": {
+      "bytes": 382,
+      "percentage": 0
+    },
+    "PowerShell": {
+      "bytes": 138,
+      "percentage": 0
+    },
+    "Go": {
+      "bytes": 70,
+      "percentage": 0
+    },
+    "Rust": {
+      "bytes": 57,
+      "percentage": 0
+    },
+    "PHP": {
+      "bytes": 36,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 27,
+      "percentage": 0
+    }
+  }
+}

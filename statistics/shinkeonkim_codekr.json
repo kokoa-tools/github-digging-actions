@@ -1,0 +1,58 @@
+{
+  "repository": "shinkeonkim/codekr",
+  "owner": "shinkeonkim",
+  "name": "codekr",
+  "description": "오픈소스 온라인 저지 시스템",
+  "language": "Kotlin",
+  "created_at": "2026-08-09 16:50:30 UTC",
+  "updated_at": "2026-09-01 02:53:14 UTC",
+  "size": 54150,
+  "stargazers_count": 1,
+  "watchers_count": 1,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:14+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Kotlin": {
+      "bytes": 2075466,
+      "percentage": 0
+    },
+    "TypeScript": {
+      "bytes": 1133937,
+      "percentage": 0
+    },
+    "Go": {
+      "bytes": 493174,
+      "percentage": 0
+    },
+    "Shell": {
+      "bytes": 86581,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 35630,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 10288,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 7550,
+      "percentage": 0
+    },
+    "Makefile": {
+      "bytes": 5615,
+      "percentage": 0
+    },
+    "Go Template": {
+      "bytes": 4683,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 2348,
+      "percentage": 0
+    }
+  }
+}

@@ -1,0 +1,3278 @@
+{
+  "usernames": [
+    "shinkeonkim",
+    "kokoa"
+  ],
+  "primary_username": "shinkeonkim",
+  "total_repositories": 109,
+  "total_commits": 2222,
+  "total_additions": 2062746,
+  "total_deletions": 698959,
+  "languages": {
+    "Python": {
+      "bytes": 1085948,
+      "bytes_percentage": 7.66,
+      "commits": 1604,
+      "additions": 34745,
+      "deletions": 4604,
+      "additions_percentage": 2.78,
+      "net_lines": 30141
+    },
+    "HTML": {
+      "bytes": 2061641,
+      "bytes_percentage": 14.55,
+      "commits": 764,
+      "additions": 30096,
+      "deletions": 7444,
+      "additions_percentage": 2.41,
+      "net_lines": 22652
+    },
+    "Shell": {
+      "bytes": 36413,
+      "bytes_percentage": 0.26,
+      "commits": 23,
+      "additions": 916,
+      "deletions": 4,
+      "additions_percentage": 0.07,
+      "net_lines": 912
+    },
+    "JavaScript": {
+      "bytes": 1585807,
+      "bytes_percentage": 11.19,
+      "commits": 856,
+      "additions": 245117,
+      "deletions": 1861,
+      "additions_percentage": 19.64,
+      "net_lines": 243256
+    },
+    "Dockerfile": {
+      "bytes": 20224,
+      "bytes_percentage": 0.14,
+      "commits": 28,
+      "additions": 645,
+      "deletions": 8,
+      "additions_percentage": 0.05,
+      "net_lines": 637
+    },
+    "SCSS": {
+      "bytes": 2688,
+      "bytes_percentage": 0.02,
+      "commits": 7,
+      "additions": 83,
+      "deletions": 0,
+      "additions_percentage": 0.01,
+      "net_lines": 83
+    },
+    "CSS": {
+      "bytes": 832246,
+      "bytes_percentage": 5.87,
+      "commits": 508,
+      "additions": 146168,
+      "deletions": 1169,
+      "additions_percentage": 11.71,
+      "net_lines": 144999
+    },
+    "Markdown": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 1606,
+      "additions": 109220,
+      "deletions": 6033,
+      "additions_percentage": 8.75,
+      "net_lines": 103187
+    },
+    "Java": {
+      "bytes": 139199,
+      "bytes_percentage": 0.98,
+      "commits": 73,
+      "additions": 4106,
+      "deletions": 44,
+      "additions_percentage": 0.33,
+      "net_lines": 4062
+    },
+    "C++": {
+      "bytes": 127336,
+      "bytes_percentage": 0.9,
+      "commits": 166,
+      "additions": 3030,
+      "deletions": 4410,
+      "additions_percentage": 0.24,
+      "net_lines": -1380
+    },
+    "Text": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 398,
+      "additions": 338716,
+      "deletions": 167901,
+      "additions_percentage": 27.13,
+      "net_lines": 170815
+    },
+    "PHP": {
+      "bytes": 14489,
+      "bytes_percentage": 0.1,
+      "commits": 67,
+      "additions": 1132,
+      "deletions": 506,
+      "additions_percentage": 0.09,
+      "net_lines": 626
+    },
+    "Hack": {
+      "bytes": 231515,
+      "bytes_percentage": 1.63,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "Assembly": {
+      "bytes": 367,
+      "bytes_percentage": 0.0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "C": {
+      "bytes": 749035,
+      "bytes_percentage": 5.29,
+      "commits": 93,
+      "additions": 666,
+      "deletions": 1585,
+      "additions_percentage": 0.05,
+      "net_lines": -919
+    },
+    "JSON": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 654,
+      "additions": 181158,
+      "deletions": 47129,
+      "additions_percentage": 14.51,
+      "net_lines": 134029
+    },
+    "INI": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 2,
+      "additions": 107,
+      "deletions": 0,
+      "additions_percentage": 0.01,
+      "net_lines": 107
+    },
+    "YAML": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 455,
+      "additions": 9718,
+      "deletions": 2052,
+      "additions_percentage": 0.78,
+      "net_lines": 7666
+    },
+    "Config": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 12,
+      "additions": 564,
+      "deletions": 19,
+      "additions_percentage": 0.05,
+      "net_lines": 545
+    },
+    "Makefile": {
+      "bytes": 3706,
+      "bytes_percentage": 0.03,
+      "commits": 18,
+      "additions": 178,
+      "deletions": 214,
+      "additions_percentage": 0.01,
+      "net_lines": -36
+    },
+    "TOML": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 36,
+      "additions": 470,
+      "deletions": 6,
+      "additions_percentage": 0.04,
+      "net_lines": 464
+    },
+    "TypeScript": {
+      "bytes": 6136097,
+      "bytes_percentage": 43.31,
+      "commits": 2571,
+      "additions": 125686,
+      "deletions": 4877,
+      "additions_percentage": 10.07,
+      "net_lines": 120809
+    },
+    "Ruby": {
+      "bytes": 128312,
+      "bytes_percentage": 0.91,
+      "commits": 134,
+      "additions": 3637,
+      "deletions": 14,
+      "additions_percentage": 0.29,
+      "net_lines": 3623
+    },
+    "Stata": {
+      "bytes": 459266,
+      "bytes_percentage": 3.24,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "HCL": {
+      "bytes": 23698,
+      "bytes_percentage": 0.17,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "Smarty": {
+      "bytes": 638,
+      "bytes_percentage": 0.0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "SQL": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 17,
+      "additions": 495,
+      "deletions": 0,
+      "additions_percentage": 0.04,
+      "net_lines": 495
+    },
+    "Vue": {
+      "bytes": 112653,
+      "bytes_percentage": 0.8,
+      "commits": 48,
+      "additions": 4809,
+      "deletions": 5,
+      "additions_percentage": 0.39,
+      "net_lines": 4804
+    },
+    "Svelte": {
+      "bytes": 54407,
+      "bytes_percentage": 0.38,
+      "commits": 9,
+      "additions": 2355,
+      "deletions": 0,
+      "additions_percentage": 0.19,
+      "net_lines": 2355
+    },
+    "Mako": {
+      "bytes": 509,
+      "bytes_percentage": 0.0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "MDX": {
+      "bytes": 245201,
+      "bytes_percentage": 1.73,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "Astro": {
+      "bytes": 1319,
+      "bytes_percentage": 0.01,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    },
+    "Go": {
+      "bytes": 116204,
+      "bytes_percentage": 0.82,
+      "commits": 44,
+      "additions": 4480,
+      "deletions": 25,
+      "additions_percentage": 0.36,
+      "net_lines": 4455
+    },
+    "XML": {
+      "bytes": 0,
+      "bytes_percentage": 0.0,
+      "commits": 2,
+      "additions": 9,
+      "deletions": 1,
+      "additions_percentage": 0.0,
+      "net_lines": 8
+    },
+    "EJS": {
+      "bytes": 311,
+      "bytes_percentage": 0.0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "additions_percentage": 0.0,
+      "net_lines": 0
+    }
+  },
+  "repositories": [
+    {
+      "name": "Algo-Sports/Algo-sports-api",
+      "owner": "Algo-Sports",
+      "description": "알고리즘 게임 대결 서비스 Algo-sports의 API 서버 저장소",
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 164,
+        "deletions": 42,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 158419,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 17032,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 8790,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 8543,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 4965,
+          "percentage": 0
+        },
+        "SCSS": {
+          "bytes": 610,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 228,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/EurekaProject-Xycar-5",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 23,
+        "additions": 1050,
+        "deletions": 310,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 38888,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/KMU_Class",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "HTML",
+      "user_commits": {
+        "commits": 44,
+        "additions": 353138,
+        "deletions": 169428,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 346536,
+          "percentage": 0
+        },
+        "Java": {
+          "bytes": 118049,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 14923,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 14523,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 944,
+          "percentage": 0
+        },
+        "C++": {
+          "bytes": 396,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/Momentum-SGD",
+      "owner": "kmu-shinkeonkim",
+      "description": "KMU Numerical-Analysis Report",
+      "language": "Python",
+      "user_commits": {
+        "commits": 18,
+        "additions": 1927,
+        "deletions": 427,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 16202,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/NumericalAnalysisExample",
+      "owner": "kmu-shinkeonkim",
+      "description": "국민대학교 수치해석시간에 다룬 코드에 설명을 더한 코드들입니다.",
+      "language": "Python",
+      "user_commits": {
+        "commits": 6,
+        "additions": 308,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 4464,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/api-pstagram",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "PHP",
+      "user_commits": {
+        "commits": 29,
+        "additions": 1273,
+        "deletions": 580,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "PHP": {
+          "bytes": 14489,
+          "percentage": 0
+        },
+        "Hack": {
+          "bytes": 3604,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 81,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/file-proessing-exam-helper",
+      "owner": "kmu-shinkeonkim",
+      "description": "화일처리 기말고사 도우미",
+      "language": "Python",
+      "user_commits": {
+        "commits": 3,
+        "additions": 1012,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 24339,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/find-dog-game",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 34,
+        "additions": 28253,
+        "deletions": 1445,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 244603,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 3565,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 1005,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-computer-achitecture",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Assembly",
+      "user_commits": {
+        "commits": 7,
+        "additions": 385,
+        "deletions": 78,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Assembly": {
+          "bytes": 367,
+          "percentage": 0
+        },
+        "C": {
+          "bytes": 151,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-notice-bot",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 7644,
+        "deletions": 2,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 3533,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-3",
+      "owner": "kmu-shinkeonkim",
+      "description": "[KMU 강의 과제] 웹서버컴퓨팅 Q&A 사이트 개발하기",
+      "language": "Python",
+      "user_commits": {
+        "commits": 6,
+        "additions": 975,
+        "deletions": 75,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 11409,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 4695,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-4-csrf",
+      "owner": "kmu-shinkeonkim",
+      "description": "[KMU 강의 과제] 웹서버컴퓨팅 Cross-Site Request Forgery(CSRF) 사이트간요청위조생성",
+      "language": "Python",
+      "user_commits": {
+        "commits": 2,
+        "additions": 706,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 8294,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 878,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-5",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 2,
+        "additions": 723,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 8897,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-6",
+      "owner": "kmu-shinkeonkim",
+      "description": "과제 6 : request 객체 실습",
+      "language": "Python",
+      "user_commits": {
+        "commits": 4,
+        "additions": 806,
+        "deletions": 2,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 8444,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1694,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-7",
+      "owner": "kmu-shinkeonkim",
+      "description": "Django의 django.contrib.auth 를 활용한 로그인 / 로그아웃 기능 실습",
+      "language": "Python",
+      "user_commits": {
+        "commits": 5,
+        "additions": 885,
+        "deletions": 2,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 6950,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 467,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-8",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 2,
+        "additions": 634,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 6834,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/kmu-webserver-homework-9",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 1194,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 15285,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1017,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/likelion-badge",
+      "owner": "kmu-shinkeonkim",
+      "description": "대학생 멋쟁이사자처럼 프로필을 이쁘게 보여주는 프로젝트",
+      "language": "Python",
+      "user_commits": {
+        "commits": 22,
+        "additions": 1079,
+        "deletions": 173,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 17426,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/nginx-lb-docker-practice",
+      "owner": "kmu-shinkeonkim",
+      "description": "다음 강의에서 다루는 내용을 Docker 환경에서 다루도록 변경한 실습 내용 | https://github.com/SCKIMOSU/SmartNetworkService/blob/main/%5B2%EC%A3%BC%EC%B0%A8_2%EC%B0%A8%EC%8B%9C%5DDNS%EC%99%80%20%EC%84%9C%EB%B2%84%EB%A1%9C%EB%93%9C%EB%B0%B8%EB%9F%B0%EC%8B%B1.md",
+      "language": "Dockerfile",
+      "user_commits": {
+        "commits": 1,
+        "additions": 96,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Dockerfile": {
+          "bytes": 966,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 41,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/peachpitch",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 77,
+        "additions": 4006,
+        "deletions": 1633,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 64164,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/smart-network-service-hw1",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "C++",
+      "user_commits": {
+        "commits": 2,
+        "additions": 265,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "C++": {
+          "bytes": 4263,
+          "percentage": 0
+        },
+        "C": {
+          "bytes": 1125,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 277,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/smart-network-service-hw2",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "C",
+      "user_commits": {
+        "commits": 4,
+        "additions": 233,
+        "deletions": 14,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "C": {
+          "bytes": 3103,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/smart-network-service-hw3",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 4,
+        "additions": 540,
+        "deletions": 5,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 8190,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 3278,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 984,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/smart-network-service-practice",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 63,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 714,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/snake-game",
+      "owner": "kmu-shinkeonkim",
+      "description": "KMU-SW C++ programming project: snake game",
+      "language": "C++",
+      "user_commits": {
+        "commits": 65,
+        "additions": 2396,
+        "deletions": 6653,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "C++": {
+          "bytes": 52109,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 1698,
+          "percentage": 0
+        },
+        "C": {
+          "bytes": 789,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/starve-free-reader-writer-with-zemaphore",
+      "owner": "kmu-shinkeonkim",
+      "description": "[HW] KMU - Operating System",
+      "language": "C++",
+      "user_commits": {
+        "commits": 7,
+        "additions": 649,
+        "deletions": 5,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "C++": {
+          "bytes": 7738,
+          "percentage": 0
+        },
+        "C": {
+          "bytes": 1260,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 299,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kmu-shinkeonkim/sw-arhitecture-garage-system",
+      "owner": "kmu-shinkeonkim",
+      "description": null,
+      "language": null,
+      "user_commits": {
+        "commits": 4,
+        "additions": 45,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {}
+    },
+    {
+      "name": "kmu-shinkeonkim/tabular-method-cli",
+      "owner": "kmu-shinkeonkim",
+      "description": "tabular method cpp src",
+      "language": "C++",
+      "user_commits": {
+        "commits": 20,
+        "additions": 1064,
+        "deletions": 254,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "C++": {
+          "bytes": 18232,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/3d-model-example",
+      "owner": "kokoa-lab",
+      "description": "3D model GLTF loader example (react-three + typescript)",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 8,
+        "additions": 10143,
+        "deletions": 120,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 2155,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1728,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 587,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/TDS-experiment-with-pencil",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": null,
+      "user_commits": {
+        "commits": 1,
+        "additions": 947,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {}
+    },
+    {
+      "name": "kokoa-lab/aether",
+      "owner": "kokoa-lab",
+      "description": "aether - Rails Webapp Experiment Repo",
+      "language": "Ruby",
+      "user_commits": {
+        "commits": 1,
+        "additions": 1585,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Ruby": {
+          "bytes": 25150,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 5650,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 1885,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 947,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 721,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 191,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/boj-problems",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "HTML",
+      "user_commits": {
+        "commits": 6,
+        "additions": 683203,
+        "deletions": 449168,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 1348757,
+          "percentage": 0
+        },
+        "C": {
+          "bytes": 742607,
+          "percentage": 0
+        },
+        "Stata": {
+          "bytes": 459266,
+          "percentage": 0
+        },
+        "Hack": {
+          "bytes": 227911,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 33307,
+          "percentage": 0
+        },
+        "C++": {
+          "bytes": 31663,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/build-testing",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "Dockerfile",
+      "user_commits": {
+        "commits": 4,
+        "additions": 39,
+        "deletions": 2,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Dockerfile": {
+          "bytes": 82,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 30,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/cache-fridge",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 7410,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 209102,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 2784,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1238,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/commit-city",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 7271,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 192909,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 2634,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1496,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/cookie-bakery",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 6953,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 191096,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3543,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1749,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/cors-port",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 7111,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 197443,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 5205,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1539,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/cozy-hive",
+      "owner": "kokoa-lab",
+      "description": "나의 작은 양봉장 - 방치형 양봉 시뮬레이션 게임",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 8,
+        "additions": 9403,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 305851,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 5315,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1431,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/dev-tarot",
+      "owner": "kokoa-lab",
+      "description": "개발자를 위한 타로 운세 — 오늘의 코딩 운세를 뽑아보세요!",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 7173,
+        "deletions": 3,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 187934,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3606,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1225,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/dice-art",
+      "owner": "kokoa-lab",
+      "description": "주사위 모자이크 아트 생성기",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 10,
+        "additions": 4931,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 25244,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1597,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 616,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 411,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/django-terraform-example",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "HCL",
+      "user_commits": {
+        "commits": 15,
+        "additions": 704,
+        "deletions": 2,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HCL": {
+          "bytes": 10666,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 5728,
+          "percentage": 0
+        },
+        "Smarty": {
+          "bytes": 638,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 209,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/duck-therapy",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 6714,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 180920,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 4652,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1460,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/fastapi-sql-injection-experment",
+      "owner": "kokoa-lab",
+      "description": "FastAPI SQL Injection 실험 프로젝트",
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 937,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 7270,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 838,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/gc-sweeper",
+      "owner": "kokoa-lab",
+      "description": "메모리 블록에서 쓰레기를 찾아 수거하는 GC 알고리즘 학습 퍼즐 게임",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 7296,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 201412,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3395,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1432,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/how-to-get-google-dot-com",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 3660,
+        "deletions": 2,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 98622,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 1961,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1454,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/nodejs-blog-example",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 5,
+        "additions": 2901,
+        "deletions": 518,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 3581,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 909,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 429,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 277,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/npm-version-era",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 6852,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 188260,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 5047,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1251,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/pattern-type",
+      "owner": "kokoa-lab",
+      "description": "12개의 코딩 상황 질문을 통해 당신의 코딩 성격을 7가지 디자인 패턴 중 하나로 진단하는 심리테스트",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 7675,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 206723,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 2602,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1236,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/please-delete-my-account",
+      "owner": "kokoa-lab",
+      "description": "대한민국 서비스 회원탈퇴의 모든 다크패턴을 체험하세요. 총 20개의 스테이지를 클리어하면 진정한 탈퇴가 완료됩니다.",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 8,
+        "additions": 8824,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 255912,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 4390,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1526,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/poll-system-experiment",
+      "owner": "kokoa-lab",
+      "description": "투표 시스템 실험 프로젝트",
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 6489,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 64939,
+          "percentage": 0
+        },
+        "Vue": {
+          "bytes": 54042,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 17350,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3914,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 1073,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 504,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 493,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/python-msa-experiment",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "Dockerfile",
+      "user_commits": {
+        "commits": 5,
+        "additions": 349,
+        "deletions": 34,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Dockerfile": {
+          "bytes": 790,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 233,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 202,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/review-slot",
+      "owner": "kokoa-lab",
+      "description": "슬롯머신을 돌려서 코드리뷰 코멘트를 생성하는 웹 애플리케이션",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 7116,
+        "deletions": 1,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 186739,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 4718,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1301,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/rsp-simulator",
+      "owner": "kokoa-lab",
+      "description": "가위 바위 보 시뮬레이터",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 3,
+        "additions": 505,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 8013,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 2185,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 1916,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/simulate-doves-hawks",
+      "owner": "kokoa-lab",
+      "description": "simulate-doves-hawks",
+      "language": "Python",
+      "user_commits": {
+        "commits": 8,
+        "additions": 524,
+        "deletions": 5,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 7229,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/stack-digger",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 9,
+        "additions": 7216,
+        "deletions": 24,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 189515,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 4093,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1379,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/term-card",
+      "owner": "kokoa-lab",
+      "description": "터미널 스타일 ASCII 명함을 생성하세요. neofetch 감성의 타이핑 애니메이션과 이미지 내보내기 지원",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 6,
+        "additions": 7198,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 183542,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 12051,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3880,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1779,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/vanilla-tsx-experiment",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 4,
+        "additions": 311,
+        "deletions": 4,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 3184,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 2124,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 256,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/video-serving-experiment",
+      "owner": "kokoa-lab",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 7595,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 59375,
+          "percentage": 0
+        },
+        "Svelte": {
+          "bytes": 54407,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 8116,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3136,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 758,
+          "percentage": 0
+        },
+        "Mako": {
+          "bytes": 509,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 368,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-lab/works-on-mine",
+      "owner": "kokoa-lab",
+      "description": "\"제 컴퓨터에선 되는데요\"를 공식 증명서로 발급합니다",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 8,
+        "additions": 6491,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 170467,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 3900,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1243,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 846,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/PEP723-practice",
+      "owner": "kokoa-study-room",
+      "description": "https://peps.python.org/pep-0723/",
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 66,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 912,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/aif-c01-study-notes",
+      "owner": "kokoa-study-room",
+      "description": "AWS Certified AI Practitioner Exam Study Notes",
+      "language": "Python",
+      "user_commits": {
+        "commits": 3,
+        "additions": 20581,
+        "deletions": 834,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 15504,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/compiler-study-site",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "MDX",
+      "user_commits": {
+        "commits": 4,
+        "additions": 8,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "MDX": {
+          "bytes": 241203,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 147978,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 22588,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/db-connection-study-page",
+      "owner": "kokoa-study-room",
+      "description": "DB 커넥션에 대한 개념",
+      "language": "HTML",
+      "user_commits": {
+        "commits": 5,
+        "additions": 751,
+        "deletions": 2,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 62335,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/db-union-query-benchmark",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 2,
+        "additions": 5246,
+        "deletions": 53,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 67202,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 53861,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 5416,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 221,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/django-blog-server-example",
+      "owner": "kokoa-study-room",
+      "description": "django-blog-server-example for likelion org. in Kookmin Univ.",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 102154,
+        "deletions": 79,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 220549,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 118427,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 20756,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 4328,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/django-word-counter-example",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "HTML",
+      "user_commits": {
+        "commits": 9,
+        "additions": 525,
+        "deletions": 24,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 8632,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 7117,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/django_serengeti_example",
+      "owner": "kokoa-study-room",
+      "description": "Django MTV 패턴을 이용한 커뮤니티 예제입니다.",
+      "language": "Python",
+      "user_commits": {
+        "commits": 28,
+        "additions": 1063,
+        "deletions": 60,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 14841,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 3593,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/ex_django_serengeti",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": null,
+      "user_commits": {
+        "commits": 33,
+        "additions": 1617,
+        "deletions": 193,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 17479,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 15815,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/hello-spring",
+      "owner": "kokoa-study-room",
+      "description": "강의 듣기[완료] : 스프링 입문 - 코드로 배우는 스프링 부트, 웹 MVC, DB 접근 기술 ",
+      "language": "Java",
+      "user_commits": {
+        "commits": 27,
+        "additions": 1424,
+        "deletions": 53,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Java": {
+          "bytes": 21150,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 2384,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/koa-rest-api-example",
+      "owner": "kokoa-study-room",
+      "description": "koa가 koa 공부하는 예시 프로젝트",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 8,
+        "additions": 1992,
+        "deletions": 32,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 628,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 539,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/kokoa-study-room.github.io",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": null,
+      "user_commits": {
+        "commits": 2,
+        "additions": 2,
+        "deletions": 0,
+        "authors": [
+          "kokoa"
+        ]
+      },
+      "languages": {}
+    },
+    {
+      "name": "kokoa-study-room/mfe-example",
+      "owner": "kokoa-study-room",
+      "description": "https://www.udemy.com/course/microfrontend-course/ practice code",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 4,
+        "additions": 56735,
+        "deletions": 7,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 16416,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 560,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/redis-practice",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "Shell",
+      "user_commits": {
+        "commits": 3,
+        "additions": 17282,
+        "deletions": 7,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Shell": {
+          "bytes": 6371,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/ruby-problem-solving",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "Ruby",
+      "user_commits": {
+        "commits": 8,
+        "additions": 246,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Ruby": {
+          "bytes": 5586,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/study-ruby",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "Ruby",
+      "user_commits": {
+        "commits": 7,
+        "additions": 10198,
+        "deletions": 108,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Ruby": {
+          "bytes": 61090,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 18285,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 3471,
+          "percentage": 0
+        },
+        "SCSS": {
+          "bytes": 2078,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 709,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/terraform-associate-004-study-notes",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 46,
+        "additions": 59118,
+        "deletions": 8147,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 22870,
+          "percentage": 0
+        },
+        "HCL": {
+          "bytes": 13032,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 7785,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 6509,
+          "percentage": 0
+        },
+        "MDX": {
+          "bytes": 3998,
+          "percentage": 0
+        },
+        "Astro": {
+          "bytes": 1319,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-study-room/transaction-isolation-level",
+      "owner": "kokoa-study-room",
+      "description": null,
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 9,
+        "additions": 3028,
+        "deletions": 2373,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 17204,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 1530,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/boj-to-pdf",
+      "owner": "kokoa-tools",
+      "description": "[학습 용도] 백준 문제를 PDF 파일로 변환해줍니다. 이제 아이패드에서 문제를 쉽게 풀자. ",
+      "language": "Python",
+      "user_commits": {
+        "commits": 7,
+        "additions": 2266,
+        "deletions": 924,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 15334,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 1220,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/commit-message-generator",
+      "owner": "kokoa-tools",
+      "description": "커밋 메세지 생성기 (Claude Code, LLM API 지원)",
+      "language": "Go",
+      "user_commits": {
+        "commits": 7,
+        "additions": 2012,
+        "deletions": 27,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Go": {
+          "bytes": 35450,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 224,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/e-gonghun-mcp",
+      "owner": "kokoa-tools",
+      "description": "e-gonghun-mcp 프로젝트",
+      "language": "Python",
+      "user_commits": {
+        "commits": 14,
+        "additions": 1947,
+        "deletions": 0,
+        "authors": [
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 49933,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/fuck-pdf",
+      "owner": "kokoa-tools",
+      "description": "Simple PDF Editing GUI Tool / 유료 프로그램들에 지쳐 만든 GUI 툴",
+      "language": "Python",
+      "user_commits": {
+        "commits": 9,
+        "additions": 1559,
+        "deletions": 3,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 20787,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/github-digging-actions",
+      "owner": "kokoa-tools",
+      "description": "개인 Github 분석기, 여러 조직에 걸쳐져 있는 Contribution을 모아서 통계를 확인하세요",
+      "language": "Ruby",
+      "user_commits": {
+        "commits": 6,
+        "additions": 1501,
+        "deletions": 50,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Ruby": {
+          "bytes": 36414,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/github-repository-start-date-checker",
+      "owner": "kokoa-tools",
+      "description": "해커톤 운영시에 사용한, 특정 일자에 시작하지 않은 레포지터리를 검출하고 목록을 뽑아내는 프로젝트입니다.",
+      "language": "Python",
+      "user_commits": {
+        "commits": 6,
+        "additions": 291,
+        "deletions": 17,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 1486,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/pdf-to-jpgs",
+      "owner": "kokoa-tools",
+      "description": "PDF의 페이지를 각각 JPG로 변환하는 도구",
+      "language": "Python",
+      "user_commits": {
+        "commits": 2,
+        "additions": 793,
+        "deletions": 0,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 7140,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 2037,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/pdf-to-png-plane",
+      "owner": "kokoa-tools",
+      "description": "PDF를 특정 레이아웃을 가진 PNG로 변환합니다.",
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 335,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 5493,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/port-killer",
+      "owner": "kokoa-tools",
+      "description": "특정 TCP 포트를 사용하고 있는 프로세스 또는 도커 컨테이너를 죽이는 sh | why? -> AI tool이 백그라운드로 포트를 사용하고 있다.",
+      "language": "Shell",
+      "user_commits": {
+        "commits": 1,
+        "additions": 220,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Shell": {
+          "bytes": 3590,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 915,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/pr-archiving",
+      "owner": "kokoa-tools",
+      "description": "특정 유저가 작성한 Repository의 Github PR 목록을 가져옵니다. 각 PR 상세 페이지 및 files 페이지의 스크린샷을 저장합니다.",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 3,
+        "additions": 1432,
+        "deletions": 1,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 7563,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/pr-message-generator",
+      "owner": "kokoa-tools",
+      "description": "pr-message-generator",
+      "language": "Go",
+      "user_commits": {
+        "commits": 9,
+        "additions": 3278,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Go": {
+          "bytes": 80754,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 224,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/randycolor",
+      "owner": "kokoa-tools",
+      "description": "랜덤 그라데이션 CSS 생성기",
+      "language": "Vue",
+      "user_commits": {
+        "commits": 5,
+        "additions": 5625,
+        "deletions": 16,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Vue": {
+          "bytes": 42266,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 23604,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 2399,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 1269,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 111,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "kokoa-tools/slack-message-collector",
+      "owner": "kokoa-tools",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 1,
+        "additions": 2918,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 61477,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/10th-oop-facts-misconceptions",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": null,
+      "user_commits": {
+        "commits": 2,
+        "additions": 100,
+        "deletions": 5,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {}
+    },
+    {
+      "name": "shinkeonkim/1day1commit",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 8,
+        "additions": 7760,
+        "deletions": 27,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 3827,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 1762,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/3d-printer-calibration-program",
+      "owner": "shinkeonkim",
+      "description": "daVinci 1.1 plus 3D priter calibration c++ cli program (created 2017)",
+      "language": "C++",
+      "user_commits": {
+        "commits": 6,
+        "additions": 445,
+        "deletions": 1,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "C++": {
+          "bytes": 9335,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/boardgame",
+      "owner": "shinkeonkim",
+      "description": "온라인 보드게임 사이트",
+      "language": "TypeScript",
+      "user_commits": {
+        "commits": 137,
+        "additions": 70677,
+        "deletions": 8405,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 2838796,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 359073,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 294048,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 20704,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 1336,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/certi-navigator-to-md-chrome-extension",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 3,
+        "additions": 827,
+        "deletions": 81,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 13032,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 5058,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/lotteng",
+      "owner": "shinkeonkim",
+      "description": "🦁2020 멋쟁이 사자처럼 8기 해커톤 LOTTENG🕒",
+      "language": null,
+      "user_commits": {
+        "commits": 180,
+        "additions": 332564,
+        "deletions": 6219,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 572669,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 225068,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 62439,
+          "percentage": 0
+        },
+        "Python": {
+          "bytes": 43603,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 52,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/mago",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": null,
+      "user_commits": {
+        "commits": 1,
+        "additions": 2,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {}
+    },
+    {
+      "name": "shinkeonkim/microbit-choreboard-initial-code",
+      "owner": "shinkeonkim",
+      "description": "A MakeCode project",
+      "language": null,
+      "user_commits": {
+        "commits": 2,
+        "additions": 187,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "TypeScript": {
+          "bytes": 590,
+          "percentage": 0
+        },
+        "Ruby": {
+          "bytes": 72,
+          "percentage": 0
+        },
+        "Makefile": {
+          "bytes": 69,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/mooyaho",
+      "owner": "shinkeonkim",
+      "description": "무야호~",
+      "language": "HTML",
+      "user_commits": {
+        "commits": 9,
+        "additions": 106,
+        "deletions": 7,
+        "authors": [
+          "kokoa",
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 3265,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 168,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/move-it",
+      "owner": "shinkeonkim",
+      "description": "Move Green Box! Avoid Red Dot!",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 3,
+        "additions": 334,
+        "deletions": 1,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 4143,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 1858,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 942,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/my-claude-code-settings",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "Shell",
+      "user_commits": {
+        "commits": 5,
+        "additions": 4710,
+        "deletions": 1,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Shell": {
+          "bytes": 2761,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/my-cv",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "HTML",
+      "user_commits": {
+        "commits": 23,
+        "additions": 3046,
+        "deletions": 592,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "HTML": {
+          "bytes": 27786,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 15308,
+          "percentage": 0
+        },
+        "Vue": {
+          "bytes": 9405,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 7918,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/my-leetcode",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 945,
+        "additions": 15654,
+        "deletions": 276,
+        "authors": [
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 93982,
+          "percentage": 0
+        },
+        "C++": {
+          "bytes": 3600,
+          "percentage": 0
+        },
+        "TypeScript": {
+          "bytes": 3364,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 3025,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/vue-blog",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "Vue",
+      "user_commits": {
+        "commits": 1,
+        "additions": 12492,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Vue": {
+          "bytes": 2504,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 611,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 163,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/what-did-you-do-today",
+      "owner": "shinkeonkim",
+      "description": "https://algorithm.sellon.link/",
+      "language": "Python",
+      "user_commits": {
+        "commits": 25,
+        "additions": 2694,
+        "deletions": 139,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 34335,
+          "percentage": 0
+        },
+        "Shell": {
+          "bytes": 5495,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 4520,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 811,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/where-am-i",
+      "owner": "shinkeonkim",
+      "description": "to build CS Roadmap site",
+      "language": "Vue",
+      "user_commits": {
+        "commits": 1,
+        "additions": 1832,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "Vue": {
+          "bytes": 3320,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 1884,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 641,
+          "percentage": 0
+        },
+        "CSS": {
+          "bytes": 493,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/wordle-online",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "Python",
+      "user_commits": {
+        "commits": 3,
+        "additions": 420,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim",
+          "kokoa"
+        ]
+      },
+      "languages": {
+        "Python": {
+          "bytes": 4496,
+          "percentage": 0
+        },
+        "JavaScript": {
+          "bytes": 2671,
+          "percentage": 0
+        },
+        "Dockerfile": {
+          "bytes": 1363,
+          "percentage": 0
+        },
+        "HTML": {
+          "bytes": 222,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/xaskify",
+      "owner": "shinkeonkim",
+      "description": "Maskify HTML DOM element (or page)",
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 7,
+        "additions": 40055,
+        "deletions": 39176,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 638,
+          "percentage": 0
+        }
+      }
+    },
+    {
+      "name": "shinkeonkim/youtube-comment-viewer",
+      "owner": "shinkeonkim",
+      "description": null,
+      "language": "JavaScript",
+      "user_commits": {
+        "commits": 1,
+        "additions": 15589,
+        "deletions": 0,
+        "authors": [
+          "shinkeonkim"
+        ]
+      },
+      "languages": {
+        "JavaScript": {
+          "bytes": 10029,
+          "percentage": 0
+        },
+        "Vue": {
+          "bytes": 1116,
+          "percentage": 0
+        },
+        "EJS": {
+          "bytes": 311,
+          "percentage": 0
+        }
+      }
+    }
+  ],
+  "commit_timeline": {},
+  "generated_at": "2027-01-01T04:38:39+0000"
+}

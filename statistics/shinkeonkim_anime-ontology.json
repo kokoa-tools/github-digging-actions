@@ -1,0 +1,34 @@
+{
+  "repository": "shinkeonkim/anime-ontology",
+  "owner": "shinkeonkim",
+  "name": "anime-ontology",
+  "description": "애니메이션 세계관 온톨로지 기반 지식 그래프",
+  "language": "Python",
+  "created_at": "2026-07-04 11:36:21 UTC",
+  "updated_at": "2026-07-19 16:21:06 UTC",
+  "size": 104,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:09+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 93410,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 7801,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 2435,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 1223,
+      "percentage": 0
+    }
+  }
+}

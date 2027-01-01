@@ -1,0 +1,26 @@
+{
+  "repository": "shinkeonkim/nextjs-blog-example",
+  "owner": "shinkeonkim",
+  "name": "nextjs-blog-example",
+  "description": null,
+  "language": "JavaScript",
+  "created_at": "2020-10-01 10:11:19 UTC",
+  "updated_at": "2020-10-01 12:38:32 UTC",
+  "size": 80,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:07+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "JavaScript": {
+      "bytes": 4500,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 596,
+      "percentage": 0
+    }
+  }
+}

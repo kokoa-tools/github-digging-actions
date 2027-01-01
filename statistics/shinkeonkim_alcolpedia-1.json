@@ -1,0 +1,46 @@
+{
+  "repository": "shinkeonkim/alcolpedia-1",
+  "owner": "shinkeonkim",
+  "name": "alcolpedia-1",
+  "description": null,
+  "language": "JavaScript",
+  "created_at": "2020-11-09 11:34:40 UTC",
+  "updated_at": "2020-12-29 12:14:37 UTC",
+  "size": 75485,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:03+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "JavaScript": {
+      "bytes": 852077,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 518716,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 93315,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 55477,
+      "percentage": 0
+    },
+    "SCSS": {
+      "bytes": 13028,
+      "percentage": 0
+    },
+    "Less": {
+      "bytes": 11874,
+      "percentage": 0
+    },
+    "Ruby": {
+      "bytes": 322,
+      "percentage": 0
+    }
+  }
+}

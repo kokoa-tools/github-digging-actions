@@ -1,0 +1,34 @@
+{
+  "repository": "shinkeonkim/voltorb-flip",
+  "owner": "shinkeonkim",
+  "name": "voltorb-flip",
+  "description": "찌리리공 뒤집기 도우미 (voltorflip.shinkeonkim.com)",
+  "language": "JavaScript",
+  "created_at": "2026-12-24 15:11:29 UTC",
+  "updated_at": "2026-12-25 09:25:45 UTC",
+  "size": 4553,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:32+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "JavaScript": {
+      "bytes": 65657,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 8880,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 8374,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 3257,
+      "percentage": 0
+    }
+  }
+}

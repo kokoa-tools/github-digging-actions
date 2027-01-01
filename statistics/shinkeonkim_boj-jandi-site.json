@@ -1,0 +1,34 @@
+{
+  "repository": "shinkeonkim/boj-jandi-site",
+  "owner": "shinkeonkim",
+  "name": "boj-jandi-site",
+  "description": "백준 온라인 저지 핸들을 입력하여 해결한 문제 잔디를 확인하세요",
+  "language": "HTML",
+  "created_at": "2026-01-20 10:38:57 UTC",
+  "updated_at": "2026-01-23 06:02:27 UTC",
+  "size": 71,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:03+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "HTML": {
+      "bytes": 13126,
+      "percentage": 0
+    },
+    "Python": {
+      "bytes": 12989,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 4736,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 681,
+      "percentage": 0
+    }
+  }
+}

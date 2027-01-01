@@ -1,0 +1,50 @@
+{
+  "repository": "shinkeonkim/oh-my-persona",
+  "owner": "shinkeonkim",
+  "name": "oh-my-persona",
+  "description": "https://persona.shinkeonkim.com/",
+  "language": "Python",
+  "created_at": "2026-08-28 15:33:38 UTC",
+  "updated_at": "2026-09-01 14:02:57 UTC",
+  "size": 30072,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:10+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "Python": {
+      "bytes": 5382117,
+      "percentage": 0
+    },
+    "TypeScript": {
+      "bytes": 3271591,
+      "percentage": 0
+    },
+    "MDX": {
+      "bytes": 357232,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 200559,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 123812,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 115441,
+      "percentage": 0
+    },
+    "PLpgSQL": {
+      "bytes": 5162,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 727,
+      "percentage": 0
+    }
+  }
+}

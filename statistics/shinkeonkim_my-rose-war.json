@@ -1,0 +1,38 @@
+{
+  "repository": "shinkeonkim/my-rose-war",
+  "owner": "shinkeonkim",
+  "name": "my-rose-war",
+  "description": null,
+  "language": "TypeScript",
+  "created_at": "2026-11-21 10:18:08 UTC",
+  "updated_at": "2026-11-22 02:28:30 UTC",
+  "size": 149,
+  "stargazers_count": 0,
+  "watchers_count": 0,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "analyzed_at": "2027-01-01T04:38:06+0000",
+  "commit_statistics": {},
+  "language_statistics": {
+    "TypeScript": {
+      "bytes": 184848,
+      "percentage": 0
+    },
+    "CSS": {
+      "bytes": 46170,
+      "percentage": 0
+    },
+    "JavaScript": {
+      "bytes": 23435,
+      "percentage": 0
+    },
+    "Dockerfile": {
+      "bytes": 635,
+      "percentage": 0
+    },
+    "HTML": {
+      "bytes": 425,
+      "percentage": 0
+    }
+  }
+}
